@@ -11,6 +11,7 @@ Military suport req =[]
 Military Target=[]
 energy required=[]
 Resource required=[]
+AvoidRooms =[]
 Game.time
 
 example: 
@@ -40,6 +41,10 @@ const strategicRoomData.player = {
     ResourceRequired: {
         W4N6: 6,
         E2S8: 3
+    },
+    AvoidRooms: {
+        W4N1: 6,
+        E2S4: 3
     },
     GameTime: Game.time
 };
