@@ -4,7 +4,7 @@ DONT USE Raw memory segment 95
 
 Communications idea
 
-Player
+```Player
 Developing =[]
 Under attack =[]
 Military suport req =[]
@@ -44,4 +44,4 @@ const strategicRoomData.player = {
     GameTime: Game.time
 };
 
-console.log(JSON.stringify(strategicRoomData, null, 2));
+console.log(JSON.stringify(strategicRoomData, null, 2));```
